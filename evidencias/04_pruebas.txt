@@ -1,0 +1,11 @@
+test_busqueda_no_distingue_mayusculas_ni_espacios_exteriores (test_recommendation_system.PruebasRecomendador.test_busqueda_no_distingue_mayusculas_ni_espacios_exteriores) ... ok
+test_catalogo_contiene_al_menos_quince_peliculas (test_recommendation_system.PruebasRecomendador.test_catalogo_contiene_al_menos_quince_peliculas) ... ok
+test_devuelve_tres_recomendaciones_sin_el_titulo_consultado (test_recommendation_system.PruebasRecomendador.test_devuelve_tres_recomendaciones_sin_el_titulo_consultado) ... ok
+test_omite_titulos_repetidos_en_el_catalogo (test_recommendation_system.PruebasRecomendador.test_omite_titulos_repetidos_en_el_catalogo) ... ok
+test_rechaza_titulo_que_no_existe (test_recommendation_system.PruebasRecomendador.test_rechaza_titulo_que_no_existe) ... ok
+test_rechaza_titulo_vacio (test_recommendation_system.PruebasRecomendador.test_rechaza_titulo_vacio) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+OK

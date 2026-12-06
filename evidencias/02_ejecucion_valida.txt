@@ -1,0 +1,27 @@
+Catalogo de peliculas:
+- Inception
+- Interstellar
+- The Matrix
+- Blade Runner 2049
+- Arrival
+- The Martian
+- Jurassic Park
+- Avatar
+- Mad Max: Fury Road
+- The Dark Knight
+- Pulp Fiction
+- The Godfather
+- Forrest Gump
+- Titanic
+- La La Land
+- Toy Story
+- Finding Nemo
+- Coco
+- Spirited Away
+- The Lord of the Rings
+
+Escribe el titulo que te gusto: 
+Tres peliculas que podrian gustarte:
+1. The Matrix
+2. Jurassic Park
+3. Avatar
